@@ -1,0 +1,16 @@
+{
+  "name": "Pahade — Tables Fluency Drill",
+  "short_name": "Pahade",
+  "description": "Instant recall drill for multiplication tables 2 to 30.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#12181B",
+  "theme_color": "#12181B",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
